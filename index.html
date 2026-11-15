@@ -1,50 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The home page of my personal portfolio.">
-    <title>Home | My Personal Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A portfolio of web development coursework by Jamal Oladele.">
+  <title>Jamal Oladele | Web Development Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <p>My Personal Portfolio</p>
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="projects.html">Projects/Work</a></li>
-                <li><a href="about.html">About/Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section>
-            <h1>Welcome to My Portfolio</h1>
-            <p>Hello! I am a student building skills in web development and digital design. This site introduces me and highlights work I am proud of.</p>
-            <p><a href="projects.html">View my projects</a></p>
-        </section>
-
-        <section>
-            <h2>Featured Work</h2>
-            <article>
-                <h3>Featured Project One</h3>
-                <p>A short description of a project, the problem it addresses, and the skills used to create it will appear here.</p>
-            </article>
-            <article>
-                <h3>Featured Project Two</h3>
-                <p>A short description of another project and what I learned while completing it will appear here.</p>
-            </article>
-        </section>
-
-        <section>
-            <h2>My Current Goals</h2>
-            <p>I am continuing to improve my HTML, accessibility, design, and problem-solving skills.</p>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 My Personal Portfolio</p>
-    </footer>
-</body>
-</html>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JO</span>Jamal Oladele</a>
+    <nav aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="projects.html">Projects / Work</a></li><li><a href="about.html">About / Contact</a></li></ul></nav>
+  </div></header><main id="main-content" tabindex="-1">
+  <section class="hero"><div class="container hero-grid">
+    <div><p class="eyebrow">Learning in public / Web development</p>
+      <h1>Clear structure.<br>Thoughtful experiences.</h1>
+      <p class="lead">I'm Jamal, a student developing practical skills in web development, accessibility, and reliable software.</p>
+      <div class="actions"><a class="button" href="projects.html">Explore my work</a><a class="button secondary" href="about.html">About &amp; contact</a></div>
+    </div>
+    <aside class="principles" aria-labelledby="approach-heading"><p class="eyebrow" style="color:#bfdbfe">My approach</p>
+      <h2 id="approach-heading">Make the web easier to use.</h2>
+      <p>Meaningful HTML gives content a clear outline. Responsive CSS makes room for different screens. Accessibility keeps real users at the center.</p>
+      <p>Each course milestone adds another layer to this portfolio.</p>
+    </aside>
+  </div></section>
+  <section class="section container" aria-labelledby="featured-heading">
+    <div class="section-header"><div><p class="eyebrow">01 / Selected work</p><h2 id="featured-heading">From structure to experience</h2></div><a href="projects.html">See all projects</a></div>
+    <div class="cards">
+      <article class="card"><span class="card-number">PROJECT 01</span><h3>Personal portfolio</h3><p>A three-page website developed through course milestones, with shared styling, responsive layouts, and an accessible contact form.</p><p><span class="tag">HTML</span><span class="tag">CSS Grid</span><span class="tag">Accessibility</span></p><a href="projects.html#portfolio">Read about the portfolio</a></article>
+      <article class="card"><span class="card-number">PROJECT 02</span><h3>Semantic profile</h3><p>My introductory HTML page, expanded with intentional styling and a layout that adapts to mobile, tablet, and desktop screens.</p><p><span class="tag">Semantic HTML</span><span class="tag">Responsive CSS</span></p><a href="https://joladele-pg.github.io/semantic-html-profile/">Visit the profile page</a></article>
+    </div>
+  </section>
+  <section class="section container" aria-labelledby="goals-heading"><div class="split">
+    <div><p class="eyebrow">02 / What comes next</p><h2 id="goals-heading">Small improvements, tested carefully.</h2><p class="section-intro">I am building stronger habits around readable code, keyboard navigation, responsive design, and testing changes before calling them finished.</p></div>
+    <div class="note"><h3>Current learning goals</h3><ul class="check-list"><li>Use semantic elements for meaningful structure.</li><li>Test layouts at 320px, 768px, and 1200px.</li><li>Connect accessibility checks to real user needs.</li></ul></div>
+  </div></section>
+</main><footer class="site-footer"><div class="container footer-inner">
+    <p>&copy; 2026 Jamal Oladele. Built with HTML, CSS, and care.</p>
+    <p><a href="https://github.com/joladele-pg/portfolio-site">Portfolio source on GitHub</a></p>
+  </div></footer></body></html>

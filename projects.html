@@ -1,56 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects and work from my personal portfolio.">
-    <title>Projects/Work | My Personal Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web development projects and the process behind them.">
+  <title>Projects &amp; Work | Jamal Oladele</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <p>My Personal Portfolio</p>
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html" aria-current="page">Projects/Work</a></li>
-                <li><a href="about.html">About/Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section>
-            <h1>Projects and Work</h1>
-            <p>This page contains examples of my work, the skills I practiced, and what I learned from each project.</p>
-        </section>
-
-        <section>
-            <h2>Selected Projects</h2>
-            <article>
-                <h3>Project One: Portfolio Website</h3>
-                <p>This project is a three-page personal portfolio built with semantic HTML.</p>
-                <p><strong>Skills:</strong> HTML structure, navigation, semantic elements, and heading hierarchy.</p>
-            </article>
-            <article>
-                <h3>Project Two: Future Project</h3>
-                <p>A description, image, and link for a future class or personal project will appear here.</p>
-                <p><strong>Skills:</strong> Skills used in this project will be listed here.</p>
-            </article>
-            <article>
-                <h3>Project Three: Future Project</h3>
-                <p>A description, image, and link for another future project will appear here.</p>
-                <p><strong>Skills:</strong> Skills used in this project will be listed here.</p>
-            </article>
-        </section>
-
-        <section>
-            <h2>Work in Progress</h2>
-            <p>I will add new projects and update these descriptions as my skills grow.</p>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 My Personal Portfolio</p>
-    </footer>
-</body>
-</html>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JO</span>Jamal Oladele</a>
+    <nav aria-label="Main navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li><a href="projects.html" aria-current="page">Projects / Work</a></li><li><a href="about.html">About / Contact</a></li></ul></nav>
+  </div></header><main id="main-content" tabindex="-1">
+  <section class="hero"><div class="container"><p class="eyebrow">The work / A growing collection</p><h1>Projects with a purpose.</h1><p class="lead">Course projects exploring how structure, design, and accessibility work together.</p></div></section>
+  <section class="section container" aria-labelledby="projects-heading"><div class="section-header"><div><p class="eyebrow">01 / Selected projects</p><h2 id="projects-heading">Built through practice</h2></div></div>
+    <div class="cards three">
+      <article class="card" id="portfolio"><span class="card-number">01 / PORTFOLIO</span><h3>A more usable portfolio</h3><p>This three-page site began as an HTML skeleton. It now uses a shared stylesheet, responsive layouts, and an accessible demonstration form.</p><p><strong>Skills:</strong> semantic HTML, Grid, Flexbox, media queries, form feedback.</p><p><span class="tag">Web development</span><span class="tag">Usability</span></p><a href="https://github.com/joladele-pg/portfolio-site">View portfolio source</a></article>
+      <article class="card"><span class="card-number">02 / PROFILE</span><h3>Semantic personal profile</h3><p>A personal introduction with a logical heading outline, descriptive image text, and sections about my interests and goals.</p><p><strong>Skills:</strong> content structure, image alternatives, lists, responsive styling.</p><p><span class="tag">HTML foundations</span><span class="tag">CSS</span></p><a href="https://joladele-pg.github.io/semantic-html-profile/">Open the profile page</a></article>
+      <article class="card"><span class="card-number">03 / PROCESS</span><h3>Plan, test, refine</h3><p>The original wireframe provides the page structure, navy and blue palette, and font pairing. The project README records design and accessibility decisions.</p><p><strong>Skills:</strong> planning, documentation, visual hierarchy, iterative review.</p><p><span class="tag">Wireframing</span><span class="tag">Documentation</span></p><a href="wireframe.png">View the original wireframe</a></article>
+    </div>
+  </section>
+  <section class="section container" aria-labelledby="progress-heading"><div class="note"><h2 id="progress-heading">Work in progress</h2><p>Future course milestones will add more JavaScript interactions and work with external data. This collection will grow as those assignments become available.</p><a href="https://github.com/joladele-pg/portfolio-site#readme">Read the project documentation</a></div></section>
+</main><footer class="site-footer"><div class="container footer-inner">
+    <p>&copy; 2026 Jamal Oladele. Built with HTML, CSS, and care.</p>
+    <p><a href="https://github.com/joladele-pg/portfolio-site">Portfolio source on GitHub</a></p>
+  </div></footer></body></html>
