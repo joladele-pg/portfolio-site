@@ -49,7 +49,7 @@ WCAG relative-luminance calculations:
 
 ## Verification
 
-All three pages passed local file/fragment-link, heading, label/reference, and horizontal-overflow checks. Form tests covered empty submission (four errors and focused summary), invalid email (one targeted error), and valid test data (no errors and an honest practice confirmation). Published-page WAVE and WebAIM Contrast Checker results are added after deployment verification. Automated scans alone do not establish complete accessibility.
+All three pages passed local file/fragment-link, heading, label/reference, and horizontal-overflow checks. Form tests covered empty submission (four errors and focused summary), invalid email (one targeted error), and valid test data (no errors and an honest practice confirmation). Published-page WAVE and WebAIM Contrast Checker results appear below. Automated scans alone do not establish complete accessibility.
 
 ## Files and local use
 
@@ -68,3 +68,13 @@ The styled version initially generated a redundant-link alert because the brand 
 ## Homework 5
 
 [Design critique PDF with annotated screenshots](docs/homework-5-design-critique.pdf)
+
+## Final published WAVE scans
+
+| Page | Errors | Contrast errors | Alerts |
+|---|---|---|---|
+| Home | 0 | 0 | 0 |
+| Projects/Work | 0 | 0 | 0 |
+| About/Contact | 0 | 0 | 1 reviewed noscript notice |
+
+[Home scan](docs/evidence/wave-portfolio-home-after.png), [Projects scan](docs/evidence/wave-portfolio-projects-after.png), and [Contact scan](docs/evidence/wave-portfolio-about-after.png). The contact notice explains why the practice button is disabled when JavaScript is unavailable. [Recorded summaries](docs/wave-final-results.json).
