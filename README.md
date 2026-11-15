@@ -54,3 +54,17 @@ All three pages passed local file/fragment-link, heading, label/reference, and h
 ## Files and local use
 
 `index.html`, `projects.html`, and `about.html` are the semantic pages; `styles.css` is the shared design system; `contact.js` implements accessible local validation. `wireframe.png` and `wireframe.svg` preserve the original site plan. Open index.html or serve the directory with a static web server.
+
+## Published-page verification - November 15, 2026
+
+WAVE checks of the published updated pages reported **0 errors and 0 contrast errors**. All 16 text/background pairs also passed normal-text WCAG AA in the official WebAIM Contrast Checker API; the lowest result was 4.93:1. Exact checker responses and source links are saved in [the contrast report](docs/webaim-contrast-checks.json). The earlier calculated ratios above use ordinary rounding; WebAIM displays truncated ratios.
+
+Keyboard activation of the skip link moved focus to main-content. Checks at 320px, 768px, and 1200px found no horizontal overflow. Static link, fragment, heading, and label/reference checks passed. These checks cover the tested states and do not establish complete WCAG conformance.
+
+### WAVE alert review
+
+The styled version initially generated a redundant-link alert because the brand and adjacent Home navigation item had the same destination. The brand is now plain text and Home remains the single navigation link. The contact page retains a reviewed noscript notice explaining the JavaScript-off behavior; that notice is an alert for manual review, not an accessibility error. The default submit button stays disabled until local validation is installed, preventing misleading submission when JavaScript is unavailable.
+
+## Homework 5
+
+[Design critique PDF with annotated screenshots](docs/homework-5-design-critique.pdf)

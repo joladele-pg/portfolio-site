@@ -49,4 +49,7 @@
     status.textContent = '';
     if (attempted) updateSummary();
   }));
+  // Enable submission only after the local handler is installed. With JS off,
+  // a disabled default submit button also prevents implicit Enter submission.
+  form.querySelector('button[type="submit"]').disabled = false;
 })();
