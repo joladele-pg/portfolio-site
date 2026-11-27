@@ -39,7 +39,26 @@
     <div><p class="eyebrow">02 / What comes next</p><h2 id="goals-heading">Small improvements, tested carefully.</h2><p class="section-intro">I am building stronger habits around readable code, keyboard navigation, responsive design, and testing changes before calling them finished.</p></div>
     <div class="note"><h3>Current learning goals</h3><ul class="check-list"><li>Use semantic elements for meaningful structure.</li><li>Test layouts at 320px, 768px, and 1200px.</li><li>Connect accessibility checks to real user needs.</li></ul></div>
   </div></section>
+  <section class="section container" id="study-planner" aria-labelledby="planner-heading">
+    <p class="eyebrow">03 / Interactive practice</p>
+    <h2 id="planner-heading">Plan a small learning step</h2>
+    <p id="learning-tip" aria-live="polite">Start with one small task you can finish today.</p>
+    <button class="button" id="next-tip" type="button">Show another learning tip</button>
+    <div class="note">
+      <label for="goal-input">Your next learning task</label>
+      <p class="field-hint" id="goal-hint">Type up to 120 characters, then add your task. This list stays only until you reload the page.</p>
+      <form id="goal-form">
+        <input id="goal-input" name="goal" type="text" maxlength="120" required aria-describedby="goal-hint goal-preview goal-error">
+        <p id="goal-preview" class="goal-preview">Your task preview will appear here.</p>
+        <p id="goal-error" class="field-error" hidden></p>
+        <button class="button" type="submit">Add task</button>
+      </form>
+      <p id="goal-status" role="status"></p>
+      <ul id="goal-list" class="goal-list" aria-label="Learning tasks"></ul>
+    </div>
+    <noscript><p>Enable JavaScript to use the learning tips and task planner.</p></noscript>
+  </section>
 </main><footer class="site-footer"><div class="container footer-inner">
     <p>&copy; 2026 Jamal Oladele. Built with HTML, CSS, and care.</p>
     <p><a href="https://github.com/joladele-pg/portfolio-site">Portfolio source on GitHub</a></p>
-  </div></footer></body></html>
+  </div></footer><script src="planner.js" defer></script></body></html>

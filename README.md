@@ -1,5 +1,13 @@
 # Jamal Oladele - Web Development Portfolio
 
+## JavaScript interactions (Homework 7 and Milestone 4)
+
+The Home page learning planner uses `querySelector` and `addEventListener` to rotate learning tips, update a styled task preview as you type, and add tasks with `createElement` and `appendChild`. Each task has a keyboard-accessible Remove button. Entries are displayed as text and remain only until the page reloads. The script is in `planner.js`; no inline click handlers are used.
+
+The About / Contact practice form uses `contact.js` to prevent invalid submissions, display linked inline errors, and clear errors as entries are corrected. It validates all four required fields, email format, and message length without alerts or a page reload.
+
+November 27 browser checks covered changing tips, live preview styling, empty-task feedback, adding literal HTML text safely, removing a task with Enter, empty contact fields, invalid email, and corrected valid data. The contact form confirmed that no message was sent or saved; the browser reported no JavaScript errors in those tested states.
+
 A three-page portfolio developed from the original Milestone 1 skeleton and wireframe.
 
 - Live site: https://joladele-pg.github.io/portfolio-site/
