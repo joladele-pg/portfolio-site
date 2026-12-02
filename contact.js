@@ -47,7 +47,17 @@
   });
   fields.forEach(field => document.getElementById(field.id).addEventListener('input', () => {
     status.textContent = '';
-    if (attempted) updateSummary();
+    if (!attempted) return;
+    // Let users correct a field without repeating its old error as they type.
+    // The next submit checks every field again, including its full format.
+    const input = document.getElementById(field.id);
+    const error = document.getElementById(field.error);
+    error.textContent = '';
+    error.hidden = true;
+    input.removeAttribute('aria-invalid');
+    const summaryLink = list.querySelector('a[href="#' + field.id + '"]');
+    if (summaryLink) summaryLink.parentElement.remove();
+    summary.hidden = list.children.length === 0;
   }));
   // Enable submission only after the local handler is installed. With JS off,
   // a disabled default submit button also prevents implicit Enter submission.

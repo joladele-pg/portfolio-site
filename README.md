@@ -1,5 +1,11 @@
 # Jamal Oladele - Web Development Portfolio
 
+## Homework 8 and capstone draft checks — December 2, 2026
+
+The contact form has four required, explicitly labeled fields. Its submit listener prevents navigation, checks empty values and email format, and displays errors in the page. Typing clears that field's previous error and removes its summary link; submitting again checks the complete value. Keyboard tests covered submission, invalid email, immediate clearing while typing, and corrected valid entries. No message is sent or saved.
+
+Fresh WAVE checks of Home, Projects, and About / Contact reported zero errors and zero contrast errors. Home and About each have one reviewed noscript notice explaining the JavaScript-off behavior. The portfolio draft is live on GitHub Pages and includes working learning-tip and task-list interactions. The optional API-fetch extension is not included in this submission.
+
 ## JavaScript interactions (Homework 7 and Milestone 4)
 
 The Home page learning planner uses `querySelector` and `addEventListener` to rotate learning tips, update a styled task preview as you type, and add tasks with `createElement` and `appendChild`. Each task has a keyboard-accessible Remove button. Entries are displayed as text and remain only until the page reloads. The script is in `planner.js`; no inline click handlers are used.
